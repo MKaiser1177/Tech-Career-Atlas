@@ -1,0 +1,6 @@
+{
+  "name": "Tech Careers Showcase & Guide",
+  "description": "An interactive showcase of technical and non-technical roles in tech, complete with career paths, required skills, an interest match quiz, and an AI Career Counselor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
